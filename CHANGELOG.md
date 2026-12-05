@@ -2,6 +2,11 @@
 
 Alla märkbara ändringar i Processkartan Skill. Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.1.0/) och versionerna är [semantiska](https://semver.org/lang/sv/). Versionen står i `processkartan/SKILL.md` och en release tas fram genom att tagga `v<version>`.
 
+## [1.4.3] - 2026-12-05
+
+### Ändrat
+- Tar bort det valfria externa malluppslaget. Skillen använder underlaget och det medföljande metodstödet. Kartformatet, valideringen och importen är oförändrade.
+
 ## [1.4.2] - 2026-12-05
 
 ### Rättat

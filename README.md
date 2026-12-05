@@ -26,11 +26,11 @@ npx skills add Pwenstrom/processkartan-skill --skill processkartan -a claude-cod
 
 Starta en ny Claude Code-session i samma mapp och skriv `/processkartan`.
 
-Kommandona installerar från det här publika GitHub-repot, bara i projektet du står i. Vill du installera för alla dina projekt, lägg till `-g`.
+Kommandona installerar den aktuella versionen från det här publika GitHub-repot, bara i projektet du står i. Vill du installera för alla dina projekt, lägg till `-g`.
 
 ### ChatGPT eller manuell ZIP-installation
 
-1. Ladda ner **`skill.zip`** från [Processkartans aktuella webbpaket](https://processkartan.promptbanken.se/skill/skill.zip).
+1. Bygg **`skill.zip`** från det här repot med `npm run build` (se nedan). Filen hamnar i `dist/skill.zip`. Processkartans webbpaket uppdateras separat.
 2. Öppna ChatGPT.
 3. Öppna Skills/Plugins och skapa eller ladda upp en Skill.
 4. Välj `skill.zip`.
@@ -51,7 +51,7 @@ För Claude Code och Codex: packa upp zippen och lägg mappen `processkartan` i 
 3. Öppna [Processkartan](https://processkartan.promptbanken.se) och **dra filen** till fönstret, eller välj **Importera**.
 4. Titta i Snabbkontroll och rätta i listan. Roller som underlaget inte nämnde lämnas tomma med flit.
 
-Skillen skickar ingenting någonstans och Processkartan har ingen egen AI. Klistra inte in personuppgifter eller sekretessbelagd information i externa AI-verktyg.
+Skillen använder metodstödet i det installerade paketet och hämtar inte externa mallar. Processkartan har ingen egen AI. Klistra inte in personuppgifter eller sekretessbelagd information i externa AI-verktyg.
 
 ## Prova med en fiktiv ansökan
 
