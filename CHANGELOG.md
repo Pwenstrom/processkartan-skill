@@ -2,6 +2,25 @@
 
 Alla märkbara ändringar i Processkartan Skill. Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.1.0/) och versionerna är [semantiska](https://semver.org/lang/sv/). Versionen står i `processkartan/SKILL.md` och en release tas fram genom att tagga `v<version>`.
 
+## [1.4.2] - 2026-12-05
+
+### Rättat
+- Citattecken runt skillens beskrivning gör att npx-installationen kan läsa YAML. Arbetssättet och filformatet ändras inte.
+
+## [1.4.1] - 2026-11-15
+
+### Ändrat
+- Verktyget heter **ProcessMap** på engelska (Processkartan på svenska). Den engelska överlämningen säger "Your process map is ready ... paste it straight into ProcessMap" och länkar med [Open ProcessMap](https://processkartan.promptbanken.se/en). Adressen, filändelsen `.processkartan.json` och `format: "processkartan"` är oförändrade.
+- `agents/openai.yaml` visar namnet ProcessMap, och beskrivningen nämner båda namnen så att skillen hittas med båda.
+
+## [1.4.0] - 2026-11-15
+
+### Nytt
+- Skillen fungerar för internationella användare. Beskrivningen (det agenten läser för att välja skill) är på engelska med svenska nyckelord, så att den hittas i både engelska och svenska samtal.
+- Nytt avsnitt *Språk* i `SKILL.md`: processen och hela svaret skrivs på användarens språk, med engelsk överlämningsmening och länken till den engelska versionen av Processkartan (https://processkartan.promptbanken.se/en). Formatet är detsamma på alla språk.
+- `agents/openai.yaml` har engelsk kort beskrivning och exempelprompt.
+- README har en engelsk del.
+
 ## [1.3.0] - 2026-10-04
 
 ### Nytt

@@ -6,7 +6,31 @@ Processkartan är en del av [Promptbanken](https://app.promptbanken.se).
 
 ## Installera Processkartan Skill
 
-1. Ladda ner **`skill.zip`** från [senaste GitHub Release](../../releases/latest).
+### Claude Code och Codex (npx)
+
+Du behöver Node.js **22.20.0 eller senare** och npm. Kontrollera med `node -v`. Öppna en terminal i projektmappen.
+
+**Codex**
+
+```bash
+npx skills add Pwenstrom/processkartan-skill --skill processkartan -a codex --copy
+```
+
+Starta en ny Codex-session i samma mapp och skriv `$processkartan`.
+
+**Claude Code**
+
+```bash
+npx skills add Pwenstrom/processkartan-skill --skill processkartan -a claude-code --copy
+```
+
+Starta en ny Claude Code-session i samma mapp och skriv `/processkartan`.
+
+Kommandona installerar från det här publika GitHub-repot, bara i projektet du står i. Vill du installera för alla dina projekt, lägg till `-g`.
+
+### ChatGPT eller manuell ZIP-installation
+
+1. Ladda ner **`skill.zip`** från [Processkartans aktuella webbpaket](https://processkartan.promptbanken.se/skill/skill.zip).
 2. Öppna ChatGPT.
 3. Öppna Skills/Plugins och skapa eller ladda upp en Skill.
 4. Välj `skill.zip`.
@@ -29,7 +53,13 @@ För Claude Code och Codex: packa upp zippen och lägg mappen `processkartan` i 
 
 Skillen skickar ingenting någonstans och Processkartan har ingen egen AI. Klistra inte in personuppgifter eller sekretessbelagd information i externa AI-verktyg.
 
-## Kontrollera nedladdningen (frivilligt)
+## Prova med en fiktiv ansökan
+
+**Före:** En medarbetare skickar en ansökan om utrustning. Chefen kontrollerar om ansökan är komplett. Om den saknar uppgifter ber chefen om komplettering, och medarbetaren skickar in igen. Om den är komplett fattar chefen beslut.
+
+**Efter:** Kartan visar två roller, vad som händer vid ja respektive nej och slingan tillbaka till inskickningen. [Ladda ner exempelkartan](processkartan/assets/exempel-ansokan.processkartan.json) och importera den på [Processkartan](https://processkartan.promptbanken.se) för att se hur den blir.
+
+## Kontrollera en nedladdning från GitHub Releases (frivilligt)
 
 Det här är inget krav för att installera. Det är för dig som vill vara säker på att filen är orörd. Varje release har en fil, `SHA256SUMS`, med kontrollsumman för `skill.zip`.
 
@@ -67,7 +97,7 @@ npm run release:dry   # torrkörning av hela releaseflödet, publicerar ingentin
 En release görs genom att höja `version` i `processkartan/SKILL.md`, lägga ett avsnitt för versionen överst i `CHANGELOG.md` och sedan tagga:
 
 ```bash
-git tag v1.2.0 && git push origin v1.2.0
+git tag vX.Y.Z && git push origin vX.Y.Z  # ersätt X.Y.Z med versionen
 ```
 
 GitHub Actions ([`.github/workflows/release.yml`](.github/workflows/release.yml)) validerar skillen, bygger `skill.zip`, räknar SHA-256, skapar `SHA256SUMS` och lägger båda på en GitHub Release med texten ur `CHANGELOG.md`. Taggen måste vara samma som versionen i `SKILL.md`, annars stannar flödet. Länken `…/releases/latest/download/skill.zip` pekar alltid på senaste releasen, så ingen länk behöver ändras.

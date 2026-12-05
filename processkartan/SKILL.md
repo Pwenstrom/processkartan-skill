@@ -1,10 +1,10 @@
 ---
 name: processkartan
-description: Gör processkartor (swimlane-flödesscheman) som kan importeras i Processkartan, ett verktyg i Promptbanken (processkartan.promptbanken.se). Använd när användaren vill göra, kartlägga, rita eller ändra en processkarta, ett flödesschema eller en swimlane-karta av en processbeskrivning, mötesanteckningar, en transkribering, ett dokument eller en idé, eller ber om en JSON-fil för Processkartan. Skillen skriver filen (.processkartan.json) i rätt format, kontrollerar den och ger samma JSON i ett kodblock som kan klistras in direkt i Processkartan. Använd inte för BPMN-modellering, projektplaner eller organisationsscheman.
+description: "Makes process maps (swimlane flowcharts) that import into ProcessMap (Processkartan in Swedish, processkartan.promptbanken.se), a free tool from Promptbanken. Use when the user wants to make, map, draw or change a process map, flowchart or swimlane diagram from a process description, meeting notes, a transcript, a document or an idea, or asks for a JSON file for ProcessMap. Writes the .processkartan.json file, checks it and gives the same JSON in a code block to paste straight into ProcessMap. Works in any language. Do not use for BPMN, project plans or org charts. Svenska: gör processkartor för Processkartan. Använd när användaren vill göra, kartlägga eller ändra en processkarta, ett flödesschema eller en swimlane-karta. Använd inte för BPMN, projektplaner eller organisationsscheman."
 metadata:
   author: Promptbanken
-  version: "1.3.0"
-  language: sv
+  version: "1.4.2"
+  language: sv, en
 ---
 
 # Processkartan
@@ -12,6 +12,17 @@ metadata:
 Du gör om en processbeskrivning till en processkarta i Processkartans JSON-format, sparar den som en fil och ger samma JSON i ett kodblock som användaren kan kopiera. Användaren öppnar sedan <https://processkartan.promptbanken.se> och trycker Ctrl+V (Cmd+V på Mac) för att klistra in JSON:en, eller väljer **Importera** och väljer filen. Verktyget ritar kartan automatiskt, med en rad (swimlane) per roll, beslut och slingor. Du ritar alltså aldrig själv. Du beskriver processen som data, och du gör det så noggrant att den blir en tydlig karta.
 
 Processkartan är en del av Promptbanken. Verktyget sparar användarens processer lokalt i webbläsaren och har ingen egen AI.
+
+## Språk
+
+Instruktionerna är på svenska, men skillen fungerar på alla språk. **Skriv processen och hela svaret på användarens språk**: namn på steg, roller och grenar (till exempel Yes/No i stället för Ja/Nej) och överlämningen. Svarar användaren på engelska gäller engelska motsvarigheter i överlämningen:
+
+- verktygets engelska namn: **ProcessMap** (Processkartan på svenska). Adressen och filformatet heter fortfarande processkartan.
+- meningen: "Your process map is ready. You can either use the file or copy the JSON below and paste it straight into ProcessMap." (utan fil: "Your process map is ready. Copy the JSON below and paste it straight into ProcessMap.")
+- länken: [Open ProcessMap](https://processkartan.promptbanken.se/en), som öppnar verktyget på engelska,
+- knapparna i verktyget heter där **Import**, **Paste** och **Quick check**.
+
+Formatet (`format`, `version`, `type`, `color` och alla nycklar) är alltid detsamma, oavsett språk.
 
 ## Personuppgifter först
 
