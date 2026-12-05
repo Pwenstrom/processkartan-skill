@@ -1,6 +1,6 @@
 # Metodik: från rått underlag till en karta du kan stå för
 
-Det här är skillens egen arbetsmetod. Den fungerar alltid, med eller utan Promptbankens verktyg. Formatet och reglerna finns i `format.md` och råd om hur kartan blir tydlig i `modellering.md`.
+Det här är skillens egen arbetsmetod. Den använder underlaget och skillens egna filer som metodstöd. Formatet och reglerna finns i `format.md` och råd om hur kartan blir tydlig i `modellering.md`.
 
 ## Fem principer
 
